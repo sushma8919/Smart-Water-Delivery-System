@@ -1,0 +1,31 @@
+@charset "UTF-8";
+
+
+body{
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:linear-gradient(to right,#1e6de0,#6aa8ff);
+  font-family:'Segoe UI';
+}
+
+.login-card{
+  width:360px;
+  padding:30px;
+  border-radius:10px;
+  background:white;
+  box-shadow:0 5px 20px rgba(0,0,0,0.2);
+}
+
+.login-title{
+  text-align:center;
+  color:#1e6de0;
+  margin-bottom:20px;
+  font-weight:bold;
+}
+
+.links{
+  text-align:center;
+  margin-top:15px;
+}

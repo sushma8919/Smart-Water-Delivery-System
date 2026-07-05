@@ -1,0 +1,47 @@
+@charset "ISO-8859-1";
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(to right, #1e6de0, #6aa8ff);
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.login-card {
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    width: 350px;
+}
+
+.login-card h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #1e6de0;
+}
+
+.login-card .form-control {
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+
+.login-card .btn-primary {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.login-card .register-link {
+    text-align: center;
+    margin-top: 15px;
+}
+
+.register-link a {
+    text-decoration: none;
+    color: #1e6de0;
+}
+
+.register-link a:hover {
+    text-decoration: underline;
+}

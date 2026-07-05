@@ -1,0 +1,36 @@
+@charset "ISO-8859-1";
+body{
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background: linear-gradient(135deg,#0077b6,#00b4d8);
+  font-family:'Segoe UI';
+}
+
+/* Card */
+.search-card{
+  width:400px;
+  border-radius:15px;
+  padding:30px;
+  background:#fff;
+  box-shadow:0 8px 25px rgba(0,0,0,0.2);
+}
+
+/* Title */
+.title{
+  text-align:center;
+  font-size:24px;
+  font-weight:bold;
+  color:#0077b6;
+  margin-bottom:20px;
+}
+
+/* Button */
+.btn-custom{
+  background:#0077b6;
+  color:white;
+}
+.btn-custom:hover{
+  background:#023e8a;
+}

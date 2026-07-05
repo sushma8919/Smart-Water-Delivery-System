@@ -1,0 +1,64 @@
+@charset "UTF-8";
+body{
+  font-family:'Segoe UI',sans-serif;
+  min-height:100vh;
+  background:linear-gradient(135deg,#0d6efd,#001f4d); /* Thick blue */
+  margin:0;
+}
+
+/* HEADER */
+.top-header{
+  display:flex;
+  align-items:center;
+  padding:20px 40px;
+  font-weight:700;
+  font-size:22px;
+  color:white;
+}
+
+/* DASHBOARD CARD */
+.dashboard-card{
+  background:#ffffff;
+  border-radius:15px;
+  padding:35px;
+  max-width:1000px;
+  width:90%;
+  margin:40px auto;
+  box-shadow:0 12px 30px rgba(0,0,0,0.25);
+}
+
+/* ACTION CARD */
+.action-card{
+  background:#f8fbff;
+  border-radius:12px;
+  padding:25px 15px;
+  text-align:center;
+  transition:0.3s;
+  height:100%;
+  border:1px solid #e6f0ff;
+}
+
+.action-card:hover{
+  transform:translateY(-6px);
+  box-shadow:0 10px 22px rgba(0,0,0,0.15);
+}
+
+.icon{
+  font-size:35px;
+  color:#0d6efd;
+}
+
+.action-card h5{
+  font-weight:700;
+  margin-top:10px;
+}
+
+.action-card p{
+  color:#666;
+  font-size:0.9rem;
+}
+
+.btn{
+  border-radius:10px;
+  font-weight:600;
+}

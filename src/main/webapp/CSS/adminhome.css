@@ -1,0 +1,41 @@
+@charset "ISO-8859-1";
+body{
+  font-family:'Segoe UI',sans-serif;
+  min-height:100vh;
+  background:linear-gradient(135deg,#e0f7ff,#4facfe);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+.login-card{
+  background:#fff;
+  border-radius:15px;
+  padding:35px;
+  max-width:420px;
+  width:100%;
+  box-shadow:0 15px 30px rgba(0,0,0,0.15);
+}
+
+.login-card h3{
+  font-weight:700;
+  color:#0d6efd;
+}
+
+.admin-title{
+  text-align:center;
+  font-size:14px;
+  color:#666;
+  margin-bottom:15px;
+}
+
+.form-control{
+  border-radius:10px;
+  padding:12px;
+}
+
+.btn{
+  border-radius:10px;
+  padding:10px;
+  font-weight:600;
+}
